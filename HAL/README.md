@@ -11,11 +11,11 @@ Change it from inside a session with `/edit-profile`, and remove it with
 
 ## The model
 
-HAL recommends the `qwen` engine. When Qwen3.8-Flash-Next is already on
-disk (`plank --model qwen` has fetched it once), `--profile hal` runs on it
-instead of your default; otherwise it uses the usual model and says so. A
-`--model` on the command line always wins. This needs plank 6.1.0 or later;
-older releases ignore the setting.
+HAL recommends the `qwen4fast` engine, Qwen4-35B-A3B (Q4_K). When it is
+already on disk (`plank --model qwen4fast` has fetched it once), `--profile
+hal` runs on it instead of your default; otherwise it uses the usual model and
+says so, and never downloads it on your behalf. A `--model` on the command
+line always wins. The engine needs plank 8.0.0 or later.
 
 ## The mail server
 

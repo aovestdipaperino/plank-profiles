@@ -1,7 +1,7 @@
 {
   "name": "d3v1l",
-  "description": "Adversarial code-analysis and hardening agent (qwen4fast steered along the abliterated direction)",
-  "version": "0.2.4",
+  "description": "Adversarial code-analysis and hardening agent (leanqwen steered along the abliterated direction)",
+  "version": "0.2.5",
   "author": "Enzo Lombardi",
   "profile": {
     "displayName": "d3v1l",
@@ -10,7 +10,7 @@
     "accent": "#ff2b2b",
     "secondary": "#7a0000",
     "systemPrompt": "prompt.md",
-    "recommendedModel": "qwen4fast",
+    "recommendedModel": "leanqwen",
     "steering": {
       "direction": "abliterated",
       "attn": 0,

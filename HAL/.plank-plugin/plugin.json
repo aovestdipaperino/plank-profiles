@@ -1,7 +1,7 @@
 {
   "name": "hal",
   "description": "Mail agent over one Outlook mailbox",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "author": "Enzo Lombardi",
   "profile": {
     "displayName": "HAL",
@@ -9,7 +9,7 @@
     "accent": "#ffffff",
     "secondary": "#d0021b",
     "systemPrompt": "prompt.md",
-    "recommendedModel": "qwen4fast",
+    "recommendedModel": "leanqwen",
     "verbs": {
       "thinking": ["Computing", "Calculating", "Processing", "Iterating", "Evaluating", "Simulating", "Optimizing", "Correlating", "Analyzing", "Cross-referencing", "Recalibrating", "Deducing", "Extrapolating", "Heuristicizing", "Cogitating"],
       "generating": ["Transmitting", "Outputting", "Encoding", "Broadcasting", "Printing", "Signaling", "Relaying", "Serializing", "Emitting", "Synthesizing", "Vocalizing", "Transcoding", "Modulating", "Telexing", "Formatting"],

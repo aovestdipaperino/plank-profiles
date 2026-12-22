@@ -11,11 +11,11 @@ Change it from inside a session with `/edit-profile`, and remove it with
 
 ## The model
 
-HAL recommends the `leanqwen` engine, LeanQwen-35B-A3B (Q4_K_M). When it is
-already on disk (`plank --model leanqwen` has fetched it once), `--profile
+HAL recommends the `nemochonk-nano` engine, NemoChonk-Nano-95B-A7B. When it is
+already on disk (`plank --model nemochonk-nano` has fetched it once), `--profile
 hal` runs on it instead of your default; otherwise it uses the usual model and
 says so, and never downloads it on your behalf. A `--model` on the command
-line always wins. The engine needs plank 8.0.4 or later.
+line always wins. The engine needs plank 8.0.6 or later.
 
 ## The mail server
 
